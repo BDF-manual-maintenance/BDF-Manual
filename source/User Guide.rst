@@ -25,6 +25,8 @@
 
 .. include:: guide/Relativity.rst
 
+.. include:: guide/Multireference.rst
+
 .. include:: guide/QM-MM.rst
 
 .. include:: guide/Optimization.rst
